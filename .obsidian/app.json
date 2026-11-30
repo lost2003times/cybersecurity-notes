@@ -1,6 +1,6 @@
 {
   "newLinkFormat": "relative",
-  "attachmentFolderPath": "./Blind SQL injection with out-of-band data exfiltration.md_Attachments",
+  "attachmentFolderPath": "./SQL injection with filter bypass via XML encoding.md_Attachments",
   "newFileLocation": "root",
   "useMarkdownLinks": true,
   "alwaysUpdateLinks": true
