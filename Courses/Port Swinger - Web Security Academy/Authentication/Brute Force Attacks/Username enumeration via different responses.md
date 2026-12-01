@@ -16,5 +16,12 @@ This lab is vulnerable to username enumeration and password brute-force attacks.
 ![](Username%20enumeration%20via%20different%20responses.md_Attachments/-20261201-2.png)
 
 - By observing the change in the length of the response, I determined that the username is 'adserver'.
-- Then in the same http request added the adserver as the username and then 
-**What I learned:**
+- Then in the same http request added the adserver as the username and then set the payload for the password.
+- Same as the username, the list for the possible passwords were given so just added that list in the payload simple list and did the same attack.
+![](Username%20enumeration%20via%20different%20responses.md_Attachments/-20261201-3.png)
+
+![](Username%20enumeration%20via%20different%20responses.md_Attachments/-20261201-4.png)
+- Determining the change in the length response gave away the password which is 'trustno1'.
+- Used both the credentials and logged into the account.
+
+![](Username%20enumeration%20via%20different%20responses.md_Attachments/-20261201-5.png)
