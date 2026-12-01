@@ -21,5 +21,14 @@ This lab is subtly vulnerable to username enumeration and password brute-force a
 
 - And just like that we have found the username of the account which is "ansible".
 
+![](Username%20enumeration%20via%20subtly%20different%20responses.md_Attachments/-20261201-4.png)
 
-**What I learned:**
+- This time I have changed the grep match to "Invalid username or password"
+- The only difference is the period '.' in both the messages.
+
+![](Username%20enumeration%20via%20subtly%20different%20responses.md_Attachments/-20261201-5.png)
+
+- And the password we found is : princess
+- Used both the credentials on the login page and it worked.
+
+![](Username%20enumeration%20via%20subtly%20different%20responses.md_Attachments/-20261201-6.png)
