@@ -115,3 +115,8 @@ print(f"\n[+] administrator password: {password}")
 ![](Blind%20SQL%20injection%20with%20conditional%20responses.md_Attachments/-20261124-2.png)
 
 ![](Blind%20SQL%20injection%20with%20conditional%20responses.md_Attachments/-20261124-3.png)
+
+**How to prevent**:
+- Common Fixes.md
+- Blind SQLi defeats the error suppression fix because this lab works on the conditional responses of the application. We can say only parameterized queries stops the SQLi.
+- Least privilege and password hashing is still relevant for this lab.
