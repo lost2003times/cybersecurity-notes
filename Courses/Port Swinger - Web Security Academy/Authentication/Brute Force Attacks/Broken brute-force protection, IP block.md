@@ -24,3 +24,6 @@ This lab is vulnerable due to a logic flaw in its password brute-force protectio
 
 ![](Broken%20brute-force%20protection,%20IP%20block.md_Attachments/Screenshot%20(124).png)
 
+**How to prevent:**
+- The given information does makes it easy to login and doing brute force but that was also possible because there was a design flaw where after every successful login the attempt counter resets. 
+- The counter should not reset after a successful login, lock should be per account not per ip and add rate limiting plus MFA.
