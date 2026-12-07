@@ -5,7 +5,6 @@ time_spent: 2.5 hours
 date: 24th Nov,2026
 Database type: Oracle
 ---
-
 **Vulnerability:** 
 
 This lab contains a blind SQL injection vulnerability. The application uses a tracking cookie for analytics, and performs a SQL query containing the value of the submitted cookie.

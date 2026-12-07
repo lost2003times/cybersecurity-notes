@@ -32,3 +32,6 @@ This lab is subtly vulnerable to username enumeration and password brute-force a
 - Used both the credentials on the login page and it worked.
 
 ![](Username%20enumeration%20via%20subtly%20different%20responses.md_Attachments/-20261201-6.png)
+
+**How to prevent:**
+- The output should stay the same even if the username is correct but the password is wrong. There should not be any difference in the Invalid inputs.

@@ -27,4 +27,4 @@ This lab is vulnerable to username enumeration and password brute-force attacks.
 ![](Username%20enumeration%20via%20different%20responses.md_Attachments/-20261201-5.png)
 
 **How to prevent:**
-- The output should stay the same even if the username is correct
+- The response length should stay the same even if the username is correct but the password is wrong. There should not be any difference in the response time when either of the response is invalid.
