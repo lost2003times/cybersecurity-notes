@@ -35,7 +35,9 @@ category='+UNION+SELECT+username_rrbljq,password_lzvmno+FROM+users_twvbrq--
 We can use the information_schema.tables to get relevant table and column information using the UNION and can retrieve the passwords and usernames and other interesting information.
 
 **How to prevent:**
+Prevents the attack:
 - Parameterized queries
+Limits the damage:
 - Least privilege DB account
 - Suppress the DB errors
 - Hash password (bcrypt/argon2)

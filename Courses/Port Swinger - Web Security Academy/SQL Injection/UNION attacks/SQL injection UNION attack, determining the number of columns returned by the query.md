@@ -17,3 +17,13 @@ By using the UNION I added another SELECT query where I found out the columns us
 UNION has 2 requirements to work which are : 
 - The individual queries must return the same number of columns.
 - The data types in each column must be compatible between the individual queries.
+
+**How to prevent:**
+Prevents the attack:
+- Parameterized queries
+Limits the damage:
+- Least privilege DB account
+- Suppress the DB errors
+- Hash password (bcrypt/argon2)
+- input validation / allow-listing for parameters with a know set of values (like category).
+

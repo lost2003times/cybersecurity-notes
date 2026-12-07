@@ -17,3 +17,12 @@ category='+UNION+SELECT+username,+password+FROM+users--
 
 **What I learned:**
 After determining the columns and the data type it contains we can use UNION to retrieve data like usernames and passwords as well and use that information to login.
+
+
+**How to prevent**:
+Prevents the attack:
+- Parameterized queries
+Limits the damage:
+- Least privilege DB account
+- Suppress the DB errors
+- Hash password (bcrypt/argon2)

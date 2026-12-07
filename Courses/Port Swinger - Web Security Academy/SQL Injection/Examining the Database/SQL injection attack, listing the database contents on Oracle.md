@@ -41,7 +41,9 @@ category='+UNION+SELECT+USERNAME_KCETUV,PASSWORD_OJIDQI+FROM+USERS_CUVMVY--
 We can retrieve the information from the Oracle as well by changing the few things according the oracle. 
 
 **How to prevent:**
+Prevents the attack:
 - Parameterized queries
+Limits the damage:
 - Least privilege DB account
 - Suppress the DB errors
 - Hash password (bcrypt/argon2)
