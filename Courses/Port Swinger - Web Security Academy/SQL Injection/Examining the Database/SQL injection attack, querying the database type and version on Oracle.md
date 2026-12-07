@@ -18,3 +18,4 @@ We can use SQL injection to find out the database version and the details we req
 ![](SQL%20injection%20attack,%20querying%20the%20database%20type%20and%20version%20on%20Oracle.md_Attachments/-20261123.png)
 
 **How to prevent:**
+- Suppress the database errors from responses, the verbose error messages confirms the injection reads the version. Give generic error messages which does not indicate any Db errors on surface. 
