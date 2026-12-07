@@ -1,6 +1,6 @@
 {
   "newLinkFormat": "relative",
-  "attachmentFolderPath": "./SQL injection vulnerability in WHERE clause allowing retrieval of hidden data.md_Attachments",
+  "attachmentFolderPath": "./SQL injection vulnerability allowing login bypass.md_Attachments",
   "newFileLocation": "root",
   "useMarkdownLinks": true,
   "alwaysUpdateLinks": true
