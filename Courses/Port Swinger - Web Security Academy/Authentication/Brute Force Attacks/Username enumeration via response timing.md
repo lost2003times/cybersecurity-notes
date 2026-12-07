@@ -36,4 +36,6 @@ Possible usernames and password lists.
 ![](Username%20enumeration%20via%20response%20timing.md_Attachments/-20261207-3.png)
 
 **How to prevent this:**
-
+- Hash the submitted password with a decoy hash even if the username is invalid, this will result into same response times regardless of the usernames and passwords being used.
+- Cap the password length so overly long passwords becomes the invalid input preventing the timing gap with long passwords.
+- Rate limiting should be tied to the account not the client header, 'X-Forwarded-For' is be mend with and can be reset by the attacker.
