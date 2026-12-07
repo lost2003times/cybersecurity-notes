@@ -120,3 +120,4 @@ print(f"\n[+] administrator password: {password}")
 - Common Fixes.md
 - Blind SQLi defeats the error suppression fix because this lab works on the conditional responses of the application. We can say only parameterized queries stops the SQLi.
 - Least privilege and password hashing is still relevant for this lab.
+- Limits this technique: avoid differential/conditional responses
