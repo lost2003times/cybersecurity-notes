@@ -25,3 +25,6 @@ This lab is vulnerable to username enumeration and password brute-force attacks.
 - Used both the credentials and logged into the account.
 
 ![](Username%20enumeration%20via%20different%20responses.md_Attachments/-20261201-5.png)
+
+**How to prevent:**
+- The output should stay the same even if the username is correct
