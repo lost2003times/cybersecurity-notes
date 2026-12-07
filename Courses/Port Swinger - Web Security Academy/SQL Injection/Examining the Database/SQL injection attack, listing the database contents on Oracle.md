@@ -5,7 +5,6 @@ time_spent: 15 mins
 date: 23rd Nov, 2026
 Database type: Oracle
 ---
-
 **Vulnerability:** 
 SQL injection vulnerability in the product category filter.
 
@@ -40,3 +39,9 @@ category='+UNION+SELECT+USERNAME_KCETUV,PASSWORD_OJIDQI+FROM+USERS_CUVMVY--
 
 **What I learned:**
 We can retrieve the information from the Oracle as well by changing the few things according the oracle. 
+
+**How to prevent:**
+- Parameterized queries
+- Least privilege DB account
+- Suppress the DB errors
+- Hash password (bcrypt/argon2)

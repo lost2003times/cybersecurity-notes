@@ -4,7 +4,6 @@ level: Practitioner
 time_spent: 10 mins
 date: 22 Nov, 2026
 ---
-
 **Vulnerability:** 
 SQL injection vulnerability in the product category filter
 

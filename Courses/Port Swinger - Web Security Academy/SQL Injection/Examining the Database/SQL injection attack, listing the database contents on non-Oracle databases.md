@@ -5,7 +5,6 @@ time_spent: 20 min
 date: 23rd Nov, 2026
 Database type: PostgreSQL
 ---
-
 **Vulnerability:** 
 SQL injection vulnerability in the product category filter.
 
@@ -34,3 +33,10 @@ category='+UNION+SELECT+username_rrbljq,password_lzvmno+FROM+users_twvbrq--
 
 **What I learned:**
 We can use the information_schema.tables to get relevant table and column information using the UNION and can retrieve the passwords and usernames and other interesting information.
+
+**How to prevent:**
+- Parameterized queries
+- Least privilege DB account
+- Suppress the DB errors
+- Hash password (bcrypt/argon2)
+
