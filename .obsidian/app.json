@@ -1,6 +1,6 @@
 {
   "newLinkFormat": "relative",
-  "attachmentFolderPath": "./Authentication - Username enumeration via account lock.md_Attachments",
+  "attachmentFolderPath": "./Broken brute-force protection, multiple credentials per request.md_Attachments",
   "newFileLocation": "root",
   "useMarkdownLinks": true,
   "alwaysUpdateLinks": true
