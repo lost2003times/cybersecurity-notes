@@ -31,4 +31,4 @@ This lab allows users to stay logged in even after they close their browser sess
 ![](Brute-forcing%20a%20stay-logged-in%20cookie.md_Attachments/Screenshot%20(137).png)
 
 **How to prevent it:**
-- 
+- The remember-me cookie was a deterministic function of the credentials (base64(user:md5(pass))), so it could be constructed and brute-forced offline, hashing didn't help because it was unsalted, fast, and still password-derived. Fix: a random server-side token, never anything derived from the password.
