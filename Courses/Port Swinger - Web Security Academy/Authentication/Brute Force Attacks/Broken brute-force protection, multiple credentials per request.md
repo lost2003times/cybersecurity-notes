@@ -19,3 +19,6 @@ This lab is vulnerable due to a logic flaw in its brute-force protection.
 
 ![](Broken%20brute-force%20protection,%20multiple%20credentials%20per%20request.md_Attachments/Screenshot%20(127).png)
 
+**How to prevent:**
+
+- The real fix is server-side input validation forcing one credential per request, the rate limiter was fine, it was just counting requests when it should have been counting guesses.
