@@ -19,4 +19,5 @@ my-account?id=carlos
 ![](2FA%20simple%20bypass.md_Attachments/Screenshot%20(128).png)
 
 **How to prevent it:**
--
+- The server should not grant the authenticated page just after one factor is being authenticated.
+- The fix is that the server must not issue an authenticated session until both factors pass.
