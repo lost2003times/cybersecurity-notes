@@ -43,6 +43,5 @@ This lab stores the user's password hash in a cookie. The lab also contains an X
 
 ![](Offline%20password%20cracking.md_Attachments/Screenshot%20(145).png)
 
-
 **How to prevent it:**
--
+- The remember-me cookie leaked an unsalted MD5 of the password; stored XSS stole it and it cracked offline where no server defense applies. Fix: random server-side tokens (no password-derived values in cookies), HttpOnly + CSP to stop theft, and argon2/bcrypt with per-user salts so any exposed hash resists offline cracking.
