@@ -147,12 +147,8 @@ def main():
 if __name__ == "__main__":
     main()
 ```
-**How to prevent it:**
-- **Root cause — the lockout behaviour must not depend on whether the account exists.** The whole leak is that locking only happens for real accounts. Return identical responses for valid and invalid usernames, including under lockout conditions, so an attacker can't tell a real account from a fake one by how the site reacts.
-- **Use uniform, generic responses everywhere.** Same message, status code, response length, and timing for "no such user", "wrong password", and "account locked". Never surface a distinct "too many attempts"/"account locked" message tied to a specific username — that message is the enumeration oracle.
-- **Don't leak password correctness on a locked account.** In phase 2 the locked account still responded differently to the correct password. A locked account should reject every attempt identically regardless of whether the password was right, so nothing can be learned while locked.
-- **Prefer protections that don't reveal account existence.** Per-account lockout inherently signals "this account exists". Favour IP/device-based throttling, exponential backoff, and CAPTCHA after repeated failures, which slow brute force without confirming a username. If account lockout is required, pair it with these so the lock message isn't the only signal.
-- **Rate-limit and monitor.** Limit login attempts per IP/session, add delays, and alert on bursts of failures across many usernames (classic enumeration pattern).
-- **Defence in depth:** don't expose username validity anywhere else either (registration "username taken", password-reset "no such email", verbose errors) — enumeration is usually possible across multiple endpoints.
 
-One-liner: *the account only locked — and only showed the lockout message — if the username was real, so the lock itself confirmed valid usernames; and a locked account still answered differently to the right password. Fix: make responses identical whether or not the account exists, including while locked, and throttle by IP rather than leaking per-account lockouts.*
+**How to prevent it:**
+
+- The account only locked and only showed the lockout message if the username was real, so the lock itself confirmed valid usernames and a locked account still answered differently to the right password. 
+- Fix: make responses identical whether or not the account exists, including while locked, and throttle by IP rather than leaking per-account lockouts.*
