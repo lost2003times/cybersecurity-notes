@@ -148,6 +148,11 @@ if __name__ == "__main__":
     main()
 ```
 
+![](Username%20enumeration%20via%20account%20lock.md_Attachments/Screenshot%202026-12-15%20144158.png)
+
+![](Username%20enumeration%20via%20account%20lock.md_Attachments/Screenshot%20(158).png)
+
+![](Username%20enumeration%20via%20account%20lock.md_Attachments/Screenshot%20(157).png)
 
 **How to prevent it:**
 
