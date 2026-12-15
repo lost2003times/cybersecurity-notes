@@ -1,6 +1,6 @@
 {
   "newLinkFormat": "relative",
-  "attachmentFolderPath": "./Password reset poisoning via middleware.md_Attachments",
+  "attachmentFolderPath": "./Password brute-force via password change.md_Attachments",
   "newFileLocation": "root",
   "useMarkdownLinks": true,
   "alwaysUpdateLinks": true
