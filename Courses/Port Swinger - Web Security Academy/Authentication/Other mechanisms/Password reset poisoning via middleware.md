@@ -22,4 +22,5 @@ This lab is vulnerable to password reset poisoning.
 ![](Password%20reset%20poisoning%20via%20middleware.md_Attachments/Screenshot%20(153).png)
 
 **How to prevent it:**
--
+- The reset link was built from the attacker-controlled X-Forwarded-Host, so the token was mailed to a link pointing at the attacker. 
+- Fix: build links from a fixed server-side domain, never from client-supplied host/forwarding headers, and validate Host against an allowlist.
