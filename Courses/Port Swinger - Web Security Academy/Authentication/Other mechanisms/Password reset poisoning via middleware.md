@@ -14,7 +14,12 @@ This lab is vulnerable to password reset poisoning.
 
 ![](Password%20reset%20poisoning%20via%20middleware.md_Attachments/Screenshot%20(151).png)
 
--  
+- I noted the token highlighted in the image and then generated a new POST request to change the password where I replaced the token in both the url and the request body and kept the password of my liking.
+![](Password%20reset%20poisoning%20via%20middleware.md_Attachments/Screenshot%20(152).png)
+
+- After that I sent the request and then logged in as carlos with the password which i created.
+- The lab was solved.
+![](Password%20reset%20poisoning%20via%20middleware.md_Attachments/Screenshot%20(153).png)
 
 **How to prevent it:**
 -
