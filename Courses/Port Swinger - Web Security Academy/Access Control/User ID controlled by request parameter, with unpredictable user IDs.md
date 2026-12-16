@@ -20,7 +20,8 @@ This lab has a horizontal privilege escalation vulnerability on the user account
 ![](User%20ID%20controlled%20by%20request%20parameter,%20with%20unpredictable%20user%20IDs.md_Attachments/Screenshot%20(193).png)
 
 - I submitted the API key and the lab was solved.
+![](User%20ID%20controlled%20by%20request%20parameter,%20with%20unpredictable%20user%20IDs.md_Attachments/Screenshot%20(194).png)
 
 
 **How to prevent it:**
--
+- Still enforce a server-side ownership check tying each record to the logged-in user, never rely on the user ID being unguessable, because unpredictable IDs (like GUIDs) still leak through pages, logs, referrers, or other accounts, and once leaked the data is exposed.
