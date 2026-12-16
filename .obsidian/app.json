@@ -1,6 +1,6 @@
 {
   "newLinkFormat": "relative",
-  "attachmentFolderPath": "./User ID controlled by request parameter with data leakage in redirect.md_Attachments",
+  "attachmentFolderPath": "./User ID controlled by request parameter with password disclosure.md_Attachments",
   "newFileLocation": "root",
   "useMarkdownLinks": true,
   "alwaysUpdateLinks": true
