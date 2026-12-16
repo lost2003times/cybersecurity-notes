@@ -1,6 +1,6 @@
 {
   "newLinkFormat": "relative",
-  "attachmentFolderPath": "./User ID controlled by request parameter with password disclosure.md_Attachments",
+  "attachmentFolderPath": "./Insecure direct object references.md_Attachments",
   "newFileLocation": "root",
   "useMarkdownLinks": true,
   "alwaysUpdateLinks": true
