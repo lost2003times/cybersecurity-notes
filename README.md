@@ -34,6 +34,18 @@ Each machine has its scans, findings and the full exploitation path.
 
 Also useful: [Important sites and search engines](Courses/Important%20Sites%20and%20Search%20Engines%20to%20Know.md).
 
+## PortSwigger Web Security Academy
+
+Lab write-ups from the [Web Security Academy](https://portswigger.net/web-security), done with Burp Suite. Each write-up covers the vulnerability, the payload, the root cause and how to fix it. Some labs also come with a Python (`requests`) exploit script.
+
+| Topic | Labs written up | Progress | Highlights |
+| --- | --- | --- | --- |
+| [SQL injection](Courses/Port%20Swinger%20-%20Web%20Security%20Academy/SQL%20Injection) | 18 | ✅ Complete | UNION attacks, examining the database, blind SQLi (conditional responses and errors, time delays, out-of-band), filter bypass via XML encoding. [Common fixes](Courses/Port%20Swinger%20-%20Web%20Security%20Academy/SQL%20Injection/Common%20Fixes.md) |
+| [Authentication](Courses/Port%20Swinger%20-%20Web%20Security%20Academy/Authentication) | 14 | ✅ Complete | Username enumeration, broken brute-force protection, 2FA bypasses, stay-logged-in cookie brute-force, password reset poisoning. Python brute-force scripts. [Common fixes](Courses/Port%20Swinger%20-%20Web%20Security%20Academy/Authentication/Common%20Fixes.md) |
+| [Access control](Courses/Port%20Swinger%20-%20Web%20Security%20Academy/Access%20Control) | 11 | 🔄 In progress | Unprotected admin functions, parameter-based and URL/method-based access control bypasses, IDOR, horizontal-to-vertical privilege escalation |
+
+Up next: finishing access control, then the next server-side topics.
+
 ## Notes
 
 - Everything here was done in my own lab, on intentionally vulnerable machines, or on legal training platforms.
