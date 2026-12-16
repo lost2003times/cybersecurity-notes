@@ -1,6 +1,6 @@
 {
   "newLinkFormat": "relative",
-  "attachmentFolderPath": "./User ID controlled by request parameter.md_Attachments",
+  "attachmentFolderPath": "./User ID controlled by request parameter, with unpredictable user IDs.md_Attachments",
   "newFileLocation": "root",
   "useMarkdownLinks": true,
   "alwaysUpdateLinks": true
